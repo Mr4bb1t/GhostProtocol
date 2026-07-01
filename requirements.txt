@@ -1,0 +1,23 @@
+# Skynet Cognitive System - Dependências Python
+
+# IA e APIs
+openai>=1.0.0          # ChatGPT API
+anthropic>=0.18.0      # Claude API (alternativa)
+
+# Processamento de Áudio
+openai-whisper>=20230314  # Speech-to-Text
+piper-tts>=1.0.0          # Text-to-Speech (alternativa: pyttsx3)
+
+# Visão Computacional
+opencv-python>=4.8.0
+ultralytics>=8.0.0     # YOLO
+numpy>=1.24.0
+pillow>=10.0.0
+
+# Servidor Web / API
+flask>=3.0.0
+flask-cors>=4.0.0
+requests>=2.31.0
+
+# Utilidades
+python-dotenv>=1.0.0   # Variáveis de ambiente
